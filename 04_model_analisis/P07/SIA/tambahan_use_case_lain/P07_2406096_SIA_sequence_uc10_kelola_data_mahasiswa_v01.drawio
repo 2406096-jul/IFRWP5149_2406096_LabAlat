@@ -1,0 +1,134 @@
+<mxfile host="65bd71144e">
+    <diagram id="seq7" name="P07 SIA Sequence SIA-UC10 Kelola Data Mahasiswa">
+        <mxGraphModel dx="1118" dy="1291" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="810" pageHeight="790" math="0" shadow="0">
+            <root>
+                <mxCell id="seq7-root"/>
+                <mxCell id="seq7-layer" parent="seq7-root"/>
+                <mxCell id="seq7-1" parent="seq7-layer" style="text;html=1;align=left;verticalAlign=top;fontStyle=1;fontSize=13;" value="P07 SIA Sequence SIA-UC10 Kelola Data Mahasiswa" vertex="1">
+                    <mxGeometry height="24" width="710" x="60" y="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq7-2" parent="seq7-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=8;" value="Diturunkan dari tabel skenario Pertemuan 5, activity Pertemuan 6, dan kandidat class SIA Pertemuan 7; objek ditulis sama dengan nama class" vertex="1">
+                    <mxGeometry height="16" width="710" x="60" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq7-3" parent="seq7-layer" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=32;fontStyle=1;fontSize=10;fillColor=#fff2cc;strokeColor=#d6b656;" value="Admin Akademik" vertex="1">
+                    <mxGeometry height="680" width="160" x="55" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq7-4" parent="seq7-layer" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=32;fontStyle=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;" value=":Sistem Data Mahasiswa" vertex="1">
+                    <mxGeometry height="680" width="160" x="315" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq7-5" parent="seq7-layer" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=32;fontStyle=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;" value=":Data Mahasiswa" vertex="1">
+                    <mxGeometry height="680" width="160" x="575" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq7-6" parent="seq7-layer" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=0;collapsible=0;width=42;height=18;fontSize=10;fontStyle=1;fillColor=none;" value="alt" vertex="1">
+                    <mxGeometry height="248" width="600" x="95" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq7-7" edge="1" parent="seq7-layer" style="html=1;endArrow=none;dashed=1;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="95" y="638" as="sourcePoint"/>
+                        <mxPoint x="695" y="638" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq7-8" parent="seq7-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="[data lengkap dan sah]" vertex="1">
+                    <mxGeometry height="14" width="200" x="147" y="463" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq7-9" parent="seq7-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="[data tidak lengkap atau tidak sah]" vertex="1">
+                    <mxGeometry height="14" width="200" x="147" y="643" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq7-10" parent="seq7-layer" style="html=1;points=[];perimeter=orthogonalPerimeter;" value="" vertex="1">
+                    <mxGeometry height="546" width="10" x="390" y="158" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq7-11" parent="seq7-layer" style="html=1;points=[];perimeter=orthogonalPerimeter;" value="" vertex="1">
+                    <mxGeometry height="44" width="10" x="650" y="194" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq7-12" parent="seq7-layer" style="html=1;points=[];perimeter=orthogonalPerimeter;" value="" vertex="1">
+                    <mxGeometry height="44" width="10" x="650" y="536" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq7-13" edge="1" parent="seq7-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="1. membuka fungsi Kelola Data Mahasiswa">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="135" y="168" as="sourcePoint"/>
+                        <mxPoint x="390" y="168" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq7-14" edge="1" parent="seq7-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="2. mengambil daftar data mahasiswa">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="400" y="200" as="sourcePoint"/>
+                        <mxPoint x="650" y="200" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq7-15" edge="1" parent="seq7-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="daftar data mahasiswa">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="650" y="232" as="sourcePoint"/>
+                        <mxPoint x="400" y="232" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq7-16" edge="1" parent="seq7-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="3. menampilkan daftar data mahasiswa">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="390" y="264" as="sourcePoint"/>
+                        <mxPoint x="135" y="264" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq7-17" edge="1" parent="seq7-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="4. memilih bentuk pengelolaan: tambah, ubah,&lt;br&gt;atau hapus">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="135" y="308" as="sourcePoint"/>
+                        <mxPoint x="390" y="308" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq7-18" edge="1" parent="seq7-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="5. menampilkan formulir sesuai bentuk&lt;br&gt;pengelolaan yang dipilih">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="390" y="352" as="sourcePoint"/>
+                        <mxPoint x="135" y="352" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq7-19" edge="1" parent="seq7-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="6. mengisi atau mengonfirmasi data&lt;br&gt;mahasiswa">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="135" y="396" as="sourcePoint"/>
+                        <mxPoint x="390" y="396" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq7-20" edge="1" parent="seq7-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="8. menyimpan perubahan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="135" y="498" as="sourcePoint"/>
+                        <mxPoint x="390" y="498" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq7-21" edge="1" parent="seq7-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="9. menyimpan perubahan data mahasiswa&lt;br&gt;(rincian pada SIA-UC11, SIA-UC12, SIA-UC13)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="400" y="542" as="sourcePoint"/>
+                        <mxPoint x="650" y="542" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq7-22" edge="1" parent="seq7-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="perubahan data tersimpan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="650" y="574" as="sourcePoint"/>
+                        <mxPoint x="400" y="574" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq7-23" edge="1" parent="seq7-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="10. menampilkan konfirmasi penyimpanan&lt;br&gt;perubahan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="390" y="618" as="sourcePoint"/>
+                        <mxPoint x="135" y="618" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq7-24" edge="1" parent="seq7-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="11. menolak penyimpanan dan menampilkan&lt;br&gt;pesan kesalahan data">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="390" y="690" as="sourcePoint"/>
+                        <mxPoint x="135" y="690" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq7-25" edge="1" parent="seq7-layer" style="html=1;endArrow=block;endFill=1;rounded=0;edgeStyle=orthogonalEdgeStyle;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="400" y="416" as="sourcePoint"/>
+                        <mxPoint x="400" y="432" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="428" y="416"/>
+                            <mxPoint x="428" y="432"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq7-26" parent="seq7-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=10;whiteSpace=wrap;" value="7. memeriksa kelengkapan dan&lt;br&gt;keabsahan data" vertex="1">
+                    <mxGeometry height="28" width="200" x="434" y="412" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

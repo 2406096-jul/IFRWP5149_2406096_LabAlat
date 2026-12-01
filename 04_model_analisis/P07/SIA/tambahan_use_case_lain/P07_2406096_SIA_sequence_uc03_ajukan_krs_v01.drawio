@@ -1,0 +1,207 @@
+<mxfile host="65bd71144e">
+    <diagram id="seq3" name="P07 SIA Sequence SIA-UC03 Ajukan KRS">
+        <mxGraphModel dx="1118" dy="1291" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="950" pageHeight="1190" math="0" shadow="0">
+            <root>
+                <mxCell id="seq3-root"/>
+                <mxCell id="seq3-layer" parent="seq3-root"/>
+                <mxCell id="seq3-1" parent="seq3-layer" style="text;html=1;align=left;verticalAlign=top;fontStyle=1;fontSize=13;" value="P07 SIA Sequence SIA-UC03 Ajukan KRS" vertex="1">
+                    <mxGeometry height="24" width="850" x="60" y="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-2" parent="seq3-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=8;" value="Diturunkan dari tabel skenario Pertemuan 5, activity Pertemuan 6, dan kandidat class SIA Pertemuan 7; objek ditulis sama dengan nama class" vertex="1">
+                    <mxGeometry height="16" width="850" x="60" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-3" parent="seq3-layer" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=32;fontStyle=1;fontSize=10;fillColor=#fff2cc;strokeColor=#d6b656;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="1080" width="160" x="55" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-4" parent="seq3-layer" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=32;fontStyle=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;" value=":Sistem KRS" vertex="1">
+                    <mxGeometry height="1080" width="160" x="275" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-5" parent="seq3-layer" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=32;fontStyle=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;" value=":KRS" vertex="1">
+                    <mxGeometry height="1080" width="160" x="495" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-6" parent="seq3-layer" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=32;fontStyle=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;" value=":Jadwal Kuliah" vertex="1">
+                    <mxGeometry height="1080" width="160" x="715" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-7" parent="seq3-layer" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=0;collapsible=0;width=42;height=18;fontSize=10;fontStyle=1;fillColor=none;" value="alt" vertex="1">
+                    <mxGeometry height="204" width="740" x="95" y="232" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-8" parent="seq3-layer" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=0;collapsible=0;width=42;height=18;fontSize=10;fontStyle=1;fillColor=none;" value="ref" vertex="1">
+                    <mxGeometry height="104" width="280" x="325" y="618" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-9" parent="seq3-layer" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=0;collapsible=0;width=42;height=18;fontSize=10;fontStyle=1;fillColor=none;" value="alt" vertex="1">
+                    <mxGeometry height="228" width="520" x="95" y="738" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-10" parent="seq3-layer" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=0;collapsible=0;width=42;height=18;fontSize=10;fontStyle=1;fillColor=none;" value="opt" vertex="1">
+                    <mxGeometry height="126" width="300" x="95" y="982" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-11" edge="1" parent="seq3-layer" style="html=1;endArrow=none;dashed=1;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="95" y="366" as="sourcePoint"/>
+                        <mxPoint x="835" y="366" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-12" edge="1" parent="seq3-layer" style="html=1;endArrow=none;dashed=1;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="95" y="884" as="sourcePoint"/>
+                        <mxPoint x="615" y="884" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-13" parent="seq3-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="[periode pengajuan KRS dibuka]" vertex="1">
+                    <mxGeometry height="14" width="200" x="147" y="235" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-14" parent="seq3-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="[periode pengajuan KRS belum dibuka atau sudah berakhir]" vertex="1">
+                    <mxGeometry height="14" width="200" x="147" y="371" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-15" parent="seq3-layer" style="text;html=1;align=center;verticalAlign=top;fontSize=10;fontStyle=1;" value="Validasi KRS (SIA-UC06)" vertex="1">
+                    <mxGeometry height="14" width="240" x="345" y="623" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-16" parent="seq3-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="[KRS lolos validasi]" vertex="1">
+                    <mxGeometry height="14" width="200" x="147" y="741" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-17" parent="seq3-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="[KRS tidak lolos validasi]" vertex="1">
+                    <mxGeometry height="14" width="200" x="147" y="889" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-18" parent="seq3-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="[mahasiswa memilih unduh bukti]" vertex="1">
+                    <mxGeometry height="14" width="200" x="147" y="985" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-19" parent="seq3-layer" style="text;html=1;align=right;verticalAlign=top;fontSize=8;" value="extension point: Bukti pengajuan tersedia" vertex="1">
+                    <mxGeometry height="12" width="240" x="149" y="1092" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-20" parent="seq3-layer" style="html=1;points=[];perimeter=orthogonalPerimeter;" value="" vertex="1">
+                    <mxGeometry height="932" width="10" x="350" y="158" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-21" parent="seq3-layer" style="html=1;points=[];perimeter=orthogonalPerimeter;" value="" vertex="1">
+                    <mxGeometry height="44" width="10" x="790" y="264" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-22" parent="seq3-layer" style="html=1;points=[];perimeter=orthogonalPerimeter;" value="" vertex="1">
+                    <mxGeometry height="44" width="10" x="570" y="664" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-23" parent="seq3-layer" style="html=1;points=[];perimeter=orthogonalPerimeter;" value="" vertex="1">
+                    <mxGeometry height="44" width="10" x="570" y="782" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-24" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="1. membuka fungsi Ajukan KRS">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="135" y="168" as="sourcePoint"/>
+                        <mxPoint x="350" y="168" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-25" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="3. mengambil daftar mata kuliah beserta jadwalnya">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="360" y="270" as="sourcePoint"/>
+                        <mxPoint x="790" y="270" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-26" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="daftar mata kuliah dan jadwal">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="790" y="302" as="sourcePoint"/>
+                        <mxPoint x="360" y="302" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-27" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="4. menampilkan daftar mata kuliah&lt;br&gt;beserta jadwalnya">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="350" y="346" as="sourcePoint"/>
+                        <mxPoint x="135" y="346" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-28" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="5. menampilkan pesan periode&lt;br&gt;pengajuan KRS tidak sedang dibuka">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="350" y="418" as="sourcePoint"/>
+                        <mxPoint x="135" y="418" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-29" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="6. memilih mata kuliah yang akan&lt;br&gt;diambil">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="135" y="478" as="sourcePoint"/>
+                        <mxPoint x="350" y="478" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-30" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="8. menampilkan ringkasan mata kuliah&lt;br&gt;yang dipilih dan jumlah SKS">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="350" y="568" as="sourcePoint"/>
+                        <mxPoint x="135" y="568" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-31" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="9. mengajukan KRS">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="135" y="600" as="sourcePoint"/>
+                        <mxPoint x="350" y="600" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-32" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="10. memvalidasi batas SKS, prasyarat&lt;br&gt;mata kuliah, dan bentrok jadwal">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="360" y="670" as="sourcePoint"/>
+                        <mxPoint x="570" y="670" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-33" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="hasil validasi KRS">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="570" y="702" as="sourcePoint"/>
+                        <mxPoint x="360" y="702" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-34" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="11. ajukan(): menyimpan pengajuan&lt;br&gt;dengan status Menunggu Keputusan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="360" y="788" as="sourcePoint"/>
+                        <mxPoint x="570" y="788" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-35" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=open;endFill=0;dashed=1;" value="pengajuan KRS tersimpan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="570" y="820" as="sourcePoint"/>
+                        <mxPoint x="360" y="820" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-36" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="12. menampilkan konfirmasi&lt;br&gt;pengajuan KRS">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="350" y="864" as="sourcePoint"/>
+                        <mxPoint x="135" y="864" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-37" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="13. menampilkan penyebab KRS tidak&lt;br&gt;valid dan meminta perbaikan pilihan&lt;br&gt;mata kuliah">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="350" y="948" as="sourcePoint"/>
+                        <mxPoint x="135" y="948" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-38" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="14. memilih unduh bukti pengajuan&lt;br&gt;KRS (khusus Mahasiswa, extend&lt;br&gt;SIA-UC02)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="135" y="1044" as="sourcePoint"/>
+                        <mxPoint x="350" y="1044" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-39" edge="1" parent="seq3-layer" style="html=1;verticalAlign=bottom;curved=0;rounded=0;fontSize=10;endArrow=block;endFill=1;" value="15. menampilkan bukti pengajuan KRS">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="350" y="1076" as="sourcePoint"/>
+                        <mxPoint x="135" y="1076" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-40" edge="1" parent="seq3-layer" style="html=1;endArrow=block;endFill=1;rounded=0;edgeStyle=orthogonalEdgeStyle;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="360" y="188" as="sourcePoint"/>
+                        <mxPoint x="360" y="204" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="388" y="188"/>
+                            <mxPoint x="388" y="204"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-41" parent="seq3-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=10;whiteSpace=wrap;" value="2. memeriksa periode&lt;br&gt;pengajuan KRS" vertex="1">
+                    <mxGeometry height="28" width="160" x="394" y="184" as="geometry"/>
+                </mxCell>
+                <mxCell id="seq3-42" edge="1" parent="seq3-layer" style="html=1;endArrow=block;endFill=1;rounded=0;edgeStyle=orthogonalEdgeStyle;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="360" y="498" as="sourcePoint"/>
+                        <mxPoint x="360" y="514" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="388" y="498"/>
+                            <mxPoint x="388" y="514"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="seq3-43" parent="seq3-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=10;whiteSpace=wrap;" value="7. menghitung jumlah SKS&lt;br&gt;mata kuliah yang dipilih" vertex="1">
+                    <mxGeometry height="28" width="160" x="394" y="494" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
