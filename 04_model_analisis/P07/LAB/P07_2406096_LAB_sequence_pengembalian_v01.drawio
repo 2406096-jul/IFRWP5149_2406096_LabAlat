@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="p07-lab-pengembalian" name="LAB-UC11 Catat Pengembalian">
-        <mxGraphModel dx="743" dy="267" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1143" dy="1006" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -45,7 +45,8 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="mk_1" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;fontSize=10;" value="1. memilih pengajuan &amp; menginput pengembalian">
-                    <mxGeometry relative="1" as="geometry">
+                    <mxGeometry relative="1" x="-0.0101" y="15" as="geometry">
+                        <mxPoint as="offset"/>
                         <mxPoint x="172" y="135" as="sourcePoint"/>
                         <mxPoint x="370" y="135" as="targetPoint"/>
                     </mxGeometry>
@@ -117,7 +118,8 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="mk_6" edge="1" parent="1" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;fontSize=10;" value="6. menampilkan konfirmasi pengembalian (status: Selesai)">
-                    <mxGeometry relative="1" as="geometry">
+                    <mxGeometry relative="1" x="0.0101" y="-25" as="geometry">
+                        <mxPoint as="offset"/>
                         <mxPoint x="370" y="825" as="sourcePoint"/>
                         <mxPoint x="172" y="825" as="targetPoint"/>
                     </mxGeometry>

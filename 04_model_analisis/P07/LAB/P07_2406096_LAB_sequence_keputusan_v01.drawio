@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="p07-lab-keputusan" name="LAB-UC06 Proses Keputusan">
-        <mxGraphModel dx="809" dy="405" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1050" pageHeight="950" math="0" shadow="0">
+        <mxGraphModel dx="880" dy="775" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1050" pageHeight="950" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -28,13 +28,14 @@
                         <mxPoint x="715" y="860" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="md_1" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;fontSize=10;" value="1. membuka daftar pengajuan berstatus Menunggu Keputusan">
-                    <mxGeometry relative="1" as="geometry">
+                <mxCell id="md_1" edge="1" parent="1" style="endArrow=block;endFill=0;html=1;rounded=0;fontSize=10;" value="1. membuka daftar pengajuan berstatus Menunggu Keputusan">
+                    <mxGeometry relative="1" x="-0.0078" y="15" as="geometry">
+                        <mxPoint as="offset"/>
                         <mxPoint x="192" y="135" as="sourcePoint"/>
                         <mxPoint x="450" y="135" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="md_2" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;fontSize=10;" value="2. ambilPengajuanMenungguKeputusan()">
+                <mxCell id="md_2" edge="1" parent="1" style="endArrow=classic;endFill=1;html=1;rounded=0;fontSize=10;" value="2. ambilPengajuanMenungguKeputusan()">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="450" y="170" as="sourcePoint"/>
                         <mxPoint x="715" y="170" as="targetPoint"/>
@@ -64,7 +65,7 @@
                 <mxCell id="gd_ada" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=1;" value="[pengajuan valid Menunggu Keputusan]" vertex="1">
                     <mxGeometry height="20" width="240" x="180" y="320" as="geometry"/>
                 </mxCell>
-                <mxCell id="md_3" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;fontSize=10;" value="3. memilih keputusan (setujui / tolak)">
+                <mxCell id="md_3" edge="1" parent="1" style="endArrow=block;endFill=0;html=1;rounded=0;fontSize=10;" value="3. memilih keputusan (setujui / tolak)">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="192" y="405" as="sourcePoint"/>
                         <mxPoint x="450" y="405" as="targetPoint"/>
@@ -77,7 +78,8 @@
                     <mxGeometry height="20" width="160" x="180" y="435" as="geometry"/>
                 </mxCell>
                 <mxCell id="md_4" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;fontSize=10;" value="4. prosesKeputusan(): mengubah status menjadi Disetujui">
-                    <mxGeometry relative="1" as="geometry">
+                    <mxGeometry relative="1" x="-0.0189" y="15" as="geometry">
+                        <mxPoint as="offset"/>
                         <mxPoint x="450" y="485" as="sourcePoint"/>
                         <mxPoint x="715" y="485" as="targetPoint"/>
                     </mxGeometry>
@@ -94,8 +96,9 @@
                 <mxCell id="gd_tolak" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=1;" value="[petugas menolak]" vertex="1">
                     <mxGeometry height="20" width="150" x="180" y="565" as="geometry"/>
                 </mxCell>
-                <mxCell id="md_5" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;fontSize=10;" value="5. prosesKeputusan(): mengubah status menjadi Ditolak">
-                    <mxGeometry relative="1" as="geometry">
+                <mxCell id="md_5" edge="1" parent="1" style="endArrow=classic;endFill=1;html=1;rounded=0;fontSize=10;" value="5. prosesKeputusan(): mengubah status menjadi Ditolak">
+                    <mxGeometry relative="1" x="-0.0189" y="10" as="geometry">
+                        <mxPoint as="offset"/>
                         <mxPoint x="450" y="610" as="sourcePoint"/>
                         <mxPoint x="715" y="610" as="targetPoint"/>
                     </mxGeometry>
@@ -107,7 +110,8 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="md_6" edge="1" parent="1" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;fontSize=10;" value="6. menampilkan hasil keputusan (status Disetujui / Ditolak)">
-                    <mxGeometry relative="1" as="geometry">
+                    <mxGeometry relative="1" x="0.0078" y="-15" as="geometry">
+                        <mxPoint as="offset"/>
                         <mxPoint x="450" y="735" as="sourcePoint"/>
                         <mxPoint x="192" y="735" as="targetPoint"/>
                     </mxGeometry>

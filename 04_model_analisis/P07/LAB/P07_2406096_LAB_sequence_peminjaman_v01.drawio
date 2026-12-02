@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="IteknnCaN-SFD6F3qejn" name="Page-1">
-        <mxGraphModel dx="835" dy="825" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="733" dy="646" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -22,7 +22,7 @@
                 <mxCell id="A-rDVFH7_EM1ftQi155G-23" parent="A-rDVFH7_EM1ftQi155G-3" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
                     <mxGeometry height="15" width="10" x="46.5" y="790" as="geometry"/>
                 </mxCell>
-                <mxCell id="A-rDVFH7_EM1ftQi155G-9" edge="1" parent="1" source="A-rDVFH7_EM1ftQi155G-1" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;" target="A-rDVFH7_EM1ftQi155G-8" value="">
+                <mxCell id="A-rDVFH7_EM1ftQi155G-9" edge="1" parent="1" source="A-rDVFH7_EM1ftQi155G-1" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=0;" target="A-rDVFH7_EM1ftQi155G-8" value="">
                     <mxGeometry relative="1" as="geometry">
                         <Array as="points">
                             <mxPoint x="120" y="100"/>
@@ -64,7 +64,7 @@
                 <mxCell id="A-rDVFH7_EM1ftQi155G-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;1.memilih peralatan yang di pinjam&lt;/font&gt;" vertex="1">
                     <mxGeometry height="30" width="165" x="60" y="70" as="geometry"/>
                 </mxCell>
-                <mxCell id="A-rDVFH7_EM1ftQi155G-11" edge="1" parent="1" source="A-rDVFH7_EM1ftQi155G-8" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;" target="A-rDVFH7_EM1ftQi155G-4">
+                <mxCell id="A-rDVFH7_EM1ftQi155G-11" edge="1" parent="1" source="A-rDVFH7_EM1ftQi155G-8" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=0;" target="A-rDVFH7_EM1ftQi155G-4">
                     <mxGeometry relative="1" as="geometry">
                         <Array as="points">
                             <mxPoint x="500" y="130"/>
@@ -77,7 +77,7 @@
                 <mxCell id="A-rDVFH7_EM1ftQi155G-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;color: rgb(63, 63, 63); font-size: 10px; background-color: transparent;&quot;&gt;3.mengisi tanggal pinjam tanggal rencana kembali dan keperluan peminjaman&lt;/span&gt;&lt;/div&gt;" vertex="1">
                     <mxGeometry height="45" width="165" x="70.5" y="320" as="geometry"/>
                 </mxCell>
-                <mxCell id="A-rDVFH7_EM1ftQi155G-18" edge="1" parent="1" source="A-rDVFH7_EM1ftQi155G-8" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;" target="A-rDVFH7_EM1ftQi155G-1">
+                <mxCell id="A-rDVFH7_EM1ftQi155G-18" edge="1" parent="1" source="A-rDVFH7_EM1ftQi155G-8" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=open;endFill=0;dashed=1;" target="A-rDVFH7_EM1ftQi155G-1">
                     <mxGeometry relative="1" x="0.0028" as="geometry">
                         <Array as="points">
                             <mxPoint x="212.2500000000001" y="530"/>
@@ -92,8 +92,8 @@
                 <mxCell id="A-rDVFH7_EM1ftQi155G-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;4.memeriksa kelengkapan isian&amp;nbsp;&lt;/font&gt;" vertex="1">
                     <mxGeometry height="30" width="150" x="455" y="400" as="geometry"/>
                 </mxCell>
-                <mxCell id="A-rDVFH7_EM1ftQi155G-21" edge="1" parent="1" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;" target="A-rDVFH7_EM1ftQi155G-8">
-                    <mxGeometry relative="1" x="-0.2816" as="geometry">
+                <mxCell id="A-rDVFH7_EM1ftQi155G-21" edge="1" parent="1" source="A-rDVFH7_EM1ftQi155G-1" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=0;" target="A-rDVFH7_EM1ftQi155G-8">
+                    <mxGeometry relative="1" x="-0.2733" as="geometry">
                         <Array as="points">
                             <mxPoint x="213.25" y="725"/>
                         </Array>
@@ -104,7 +104,7 @@
                 <mxCell id="A-rDVFH7_EM1ftQi155G-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;6.mengirim pengajuan&lt;/font&gt;" vertex="1">
                     <mxGeometry height="30" width="165" x="62.5" y="690" as="geometry"/>
                 </mxCell>
-                <mxCell id="A-rDVFH7_EM1ftQi155G-24" edge="1" parent="1" source="A-rDVFH7_EM1ftQi155G-8" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;">
+                <mxCell id="A-rDVFH7_EM1ftQi155G-24" edge="1" parent="1" source="A-rDVFH7_EM1ftQi155G-8" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=0;">
                     <mxGeometry relative="1" x="-0.16" as="geometry">
                         <Array as="points">
                             <mxPoint x="450.7500000000001" y="807.5"/>
@@ -116,7 +116,7 @@
                 <mxCell id="A-rDVFH7_EM1ftQi155G-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;7.ajukan():menyimpan pengajuan dengan status menunggu keputusan&lt;/font&gt;" vertex="1">
                     <mxGeometry height="60" width="125" x="376.5" y="740" as="geometry"/>
                 </mxCell>
-                <mxCell id="A-rDVFH7_EM1ftQi155G-26" edge="1" parent="1" source="A-rDVFH7_EM1ftQi155G-8" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;" target="A-rDVFH7_EM1ftQi155G-1">
+                <mxCell id="A-rDVFH7_EM1ftQi155G-26" edge="1" parent="1" source="A-rDVFH7_EM1ftQi155G-8" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=open;endFill=0;dashed=1;" target="A-rDVFH7_EM1ftQi155G-1">
                     <mxGeometry relative="1" x="0.2766" as="geometry">
                         <Array as="points">
                             <mxPoint x="213.75" y="850"/>
@@ -131,7 +131,7 @@
                 <mxCell id="A-rDVFH7_EM1ftQi155G-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;peralatan tidak tersedia&lt;/font&gt;" vertex="1">
                     <mxGeometry height="30" width="150" x="147.5" y="190" as="geometry"/>
                 </mxCell>
-                <mxCell id="A-rDVFH7_EM1ftQi155G-33" edge="1" parent="1" source="A-rDVFH7_EM1ftQi155G-8" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;">
+                <mxCell id="A-rDVFH7_EM1ftQi155G-33" edge="1" parent="1" source="A-rDVFH7_EM1ftQi155G-8" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=open;endFill=0;dashed=1;">
                     <mxGeometry relative="1" x="-0.0016" as="geometry">
                         <Array as="points">
                             <mxPoint x="212.75" y="280"/>
@@ -158,7 +158,7 @@
                 <mxCell id="A-rDVFH7_EM1ftQi155G-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;isian tidak [lengkap]&lt;/font&gt;" vertex="1">
                     <mxGeometry height="30" width="125" x="61.5" y="550" as="geometry"/>
                 </mxCell>
-                <mxCell id="A-rDVFH7_EM1ftQi155G-39" edge="1" parent="1" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;">
+                <mxCell id="A-rDVFH7_EM1ftQi155G-39" edge="1" parent="1" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=open;endFill=0;dashed=1;">
                     <mxGeometry relative="1" x="0.0028" as="geometry">
                         <Array as="points">
                             <mxPoint x="214" y="645"/>
@@ -188,7 +188,7 @@
                         <mxPoint x="365" y="950" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="A-rDVFH7_EM1ftQi155G-46" edge="1" parent="1" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;">
+                <mxCell id="A-rDVFH7_EM1ftQi155G-46" edge="1" parent="1" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=open;endFill=0;dashed=1;">
                     <mxGeometry relative="1" x="0.2766" as="geometry">
                         <Array as="points">
                             <mxPoint x="212.5" y="1010"/>
