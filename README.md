@@ -31,11 +31,12 @@
 - 📫Pertemuan 6 - Activity Diagram
 - 📫Pertemuan   - Assessment
 - 📫Pertemuan 7 - SEQUENCE DIAGRAM
+- 📫Pertemuan 8 - CLASS DIAGRAM DESAIN
 
 - ⚡ Fun fact **I don't always know what I'm doing, but somehow it works. 🚀
     - ☕ Fuel : Coffee. More coffee. n some coffee
     - 🎯 Life goal : Write code that future me won't hate.
-          - Spoiler: future me usually hates it. 💀**
+    - Spoiler: future me usually hates it. 💀**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
