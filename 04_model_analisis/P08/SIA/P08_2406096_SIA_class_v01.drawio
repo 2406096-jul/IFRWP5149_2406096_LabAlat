@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="cls2" name="P08 SIA Class Diagram Desain Lengkap (seluruh use case SIA)">
-        <mxGraphModel dx="1118" dy="1291" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1220" pageHeight="1430" math="0" shadow="0">
+        <mxGraphModel dx="3056" dy="1123" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1220" pageHeight="1430" math="0" shadow="0">
             <root>
                 <mxCell id="cls2-root"/>
                 <mxCell id="cls2-layer" parent="cls2-root"/>
@@ -32,109 +32,105 @@
                     <mxGeometry height="104" width="270" x="480" y="90" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n9" parent="cls2-c-kal" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="- namaAgenda: String&lt;br&gt;- tanggalMulai: Date&lt;br&gt;- tanggalSelesai: Date" vertex="1">
-                    <mxGeometry height="56" width="270" x="0" y="26" as="geometry"/>
+                    <mxGeometry height="56" width="270" y="26" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n10" parent="cls2-c-kal" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="" vertex="1">
-                    <mxGeometry height="22" width="270" x="0" y="82" as="geometry"/>
+                    <mxGeometry height="22" width="270" y="82" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-c-mhs" parent="cls2-layer" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;startSize=26;horizontal=1;collapsible=0;html=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;marginBottom=0;" value="Mahasiswa" vertex="1">
-                    <mxGeometry height="202" width="250" x="70" y="270" as="geometry"/>
+                    <mxGeometry height="202" width="250" x="-230" y="270" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n11" parent="cls2-c-mhs" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="- nim: String&lt;br&gt;- nama: String&lt;br&gt;- programStudi: String" vertex="1">
-                    <mxGeometry height="56" width="250" x="0" y="26" as="geometry"/>
+                    <mxGeometry height="56" width="250" y="26" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n12" parent="cls2-c-mhs" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="+ tambah(): void&lt;br&gt;+ ubah(): void&lt;br&gt;+ hapus(): void&lt;br&gt;+ lihatJadwalKuliah(): void&lt;br&gt;+ ajukanKRS(): void&lt;br&gt;+ unduhBuktiPengajuanKRS(): void&lt;br&gt;+ lihatKHS(): void" vertex="1">
-                    <mxGeometry height="120" width="250" x="0" y="82" as="geometry"/>
+                    <mxGeometry height="120" width="250" y="82" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-c-civ" parent="cls2-layer" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;startSize=40;horizontal=1;collapsible=0;html=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;marginBottom=0;" value="&amp;lt;&amp;lt;actor&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Civitas Akademika&lt;/b&gt;" vertex="1">
-                    <mxGeometry height="88" width="270" x="480" y="270" as="geometry"/>
+                    <mxGeometry height="88" width="270" x="1230" y="48" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n13" parent="cls2-c-civ" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="- idPengguna: String" vertex="1">
-                    <mxGeometry height="24" width="270" x="0" y="40" as="geometry"/>
+                    <mxGeometry height="24" width="270" y="40" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n14" parent="cls2-c-civ" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="+ lihatKalenderAkademik(): void" vertex="1">
-                    <mxGeometry height="24" width="270" x="0" y="64" as="geometry"/>
+                    <mxGeometry height="24" width="270" y="64" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-c-dsn" parent="cls2-layer" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;startSize=40;horizontal=1;collapsible=0;html=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;marginBottom=0;" value="&amp;lt;&amp;lt;actor&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Dosen&lt;/b&gt;" vertex="1">
-                    <mxGeometry height="104" width="200" x="900" y="270" as="geometry"/>
+                    <mxGeometry height="104" width="200" x="1265" y="261" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n15" parent="cls2-c-dsn" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="- nidn: String&lt;br&gt;- nama: String" vertex="1">
-                    <mxGeometry height="40" width="200" x="0" y="40" as="geometry"/>
+                    <mxGeometry height="40" width="200" y="40" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n16" parent="cls2-c-dsn" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="+ inputNilaiMataKuliah(): void" vertex="1">
-                    <mxGeometry height="24" width="200" x="0" y="80" as="geometry"/>
+                    <mxGeometry height="24" width="200" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-c-nm" parent="cls2-layer" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;startSize=26;horizontal=1;collapsible=0;html=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;marginBottom=0;" value="Nilai Mata Kuliah" vertex="1">
                     <mxGeometry height="106" width="270" x="480" y="490" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n17" parent="cls2-c-nm" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="- nilai: int&lt;br&gt;- statusPublikasi: StatusPublikasi" vertex="1">
-                    <mxGeometry height="40" width="270" x="0" y="26" as="geometry"/>
+                    <mxGeometry height="40" width="270" y="26" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n18" parent="cls2-c-nm" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="+ inputNilai(nilai: int): void&lt;br&gt;+ publikasikan(): void" vertex="1">
-                    <mxGeometry height="40" width="270" x="0" y="66" as="geometry"/>
+                    <mxGeometry height="40" width="270" y="66" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-c-adm" parent="cls2-layer" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;startSize=40;horizontal=1;collapsible=0;html=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;marginBottom=0;" value="&amp;lt;&amp;lt;actor&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Admin Akademik&lt;/b&gt;" vertex="1">
-                    <mxGeometry height="136" width="250" x="900" y="490" as="geometry"/>
+                    <mxGeometry height="136" width="250" x="1280" y="484" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n19" parent="cls2-c-adm" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="- idAdmin: String&lt;br&gt;- nama: String" vertex="1">
-                    <mxGeometry height="40" width="250" x="0" y="40" as="geometry"/>
+                    <mxGeometry height="40" width="250" y="40" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n20" parent="cls2-c-adm" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="+ kelolaDataMahasiswa(): void&lt;br&gt;+ kelolaJadwalKuliah(): void&lt;br&gt;+ mengesahkanNilai(): void" vertex="1">
-                    <mxGeometry height="56" width="250" x="0" y="80" as="geometry"/>
+                    <mxGeometry height="56" width="250" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-c-krs" parent="cls2-layer" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;startSize=26;horizontal=1;collapsible=0;html=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;marginBottom=0;" value="KRS" vertex="1">
                     <mxGeometry height="138" width="250" x="70" y="720" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n21" parent="cls2-c-krs" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="- tanggalPengajuan: Date&lt;br&gt;- jumlahSks: int&lt;br&gt;- status: StatusKRS&lt;br&gt;- catatanKeputusan: String" vertex="1">
-                    <mxGeometry height="72" width="250" x="0" y="26" as="geometry"/>
+                    <mxGeometry height="72" width="250" y="26" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n22" parent="cls2-c-krs" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="+ ajukan(): void&lt;br&gt;+ prosesKeputusan(): void" vertex="1">
-                    <mxGeometry height="40" width="250" x="0" y="98" as="geometry"/>
+                    <mxGeometry height="40" width="250" y="98" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-c-jdw" parent="cls2-layer" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;startSize=26;horizontal=1;collapsible=0;html=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;marginBottom=0;" value="Jadwal Kuliah" vertex="1">
                     <mxGeometry height="170" width="270" x="890" y="720" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n23" parent="cls2-c-jdw" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="- mataKuliah: String&lt;br&gt;- dosenPengampu: String&lt;br&gt;- hari: String&lt;br&gt;- jam: String&lt;br&gt;- ruang: String" vertex="1">
-                    <mxGeometry height="88" width="270" x="0" y="26" as="geometry"/>
+                    <mxGeometry height="88" width="270" y="26" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n24" parent="cls2-c-jdw" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="+ tambah(): void&lt;br&gt;+ ubah(): void&lt;br&gt;+ hapus(): void" vertex="1">
-                    <mxGeometry height="56" width="270" x="0" y="114" as="geometry"/>
+                    <mxGeometry height="56" width="270" y="114" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-c-dw" parent="cls2-layer" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;startSize=40;horizontal=1;collapsible=0;html=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;marginBottom=0;" value="&amp;lt;&amp;lt;actor&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Dosen Wali&lt;/b&gt;" vertex="1">
-                    <mxGeometry height="104" width="250" x="70" y="950" as="geometry"/>
+                    <mxGeometry height="104" width="250" x="-260" y="970" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n25" parent="cls2-c-dw" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="- nidn: String&lt;br&gt;- nama: String" vertex="1">
-                    <mxGeometry height="40" width="250" x="0" y="40" as="geometry"/>
+                    <mxGeometry height="40" width="250" y="40" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n26" parent="cls2-c-dw" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="+ prosesKeputusanKRS(): void" vertex="1">
-                    <mxGeometry height="24" width="250" x="0" y="80" as="geometry"/>
+                    <mxGeometry height="24" width="250" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-c-e1" parent="cls2-layer" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;startSize=40;horizontal=1;collapsible=0;html=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;marginBottom=0;" value="&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;StatusPublikasi&lt;/b&gt;" vertex="1">
                     <mxGeometry height="80" width="210" x="510" y="650" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n27" parent="cls2-c-e1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="Belum Terpublikasi&lt;br&gt;Terpublikasi" vertex="1">
-                    <mxGeometry height="40" width="210" x="0" y="40" as="geometry"/>
+                    <mxGeometry height="40" width="210" y="40" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-c-e2" parent="cls2-layer" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;startSize=40;horizontal=1;collapsible=0;html=1;fontSize=10;fillColor=#dae8fc;strokeColor=#6c8ebf;marginBottom=0;" value="&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;StatusKRS&lt;/b&gt;" vertex="1">
                     <mxGeometry height="96" width="220" x="480" y="830" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n28" parent="cls2-c-e2" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingRight=2;fontSize=9;fillColor=#ffffff;strokeColor=#6c8ebf;" value="Menunggu Keputusan&lt;br&gt;Disetujui&lt;br&gt;Ditolak" vertex="1">
-                    <mxGeometry height="56" width="220" x="0" y="40" as="geometry"/>
+                    <mxGeometry height="56" width="220" y="40" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n29" edge="1" parent="cls2-layer" source="cls2-c-mhs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=9;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;endSize=12;exitX=1.0000;exitY=0.2079;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.4773;entryDx=0;entryDy=0;" target="cls2-c-civ">
                     <mxGeometry relative="1" as="geometry">
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="cls2-n30" edge="1" parent="cls2-layer" source="cls2-c-dsn" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=9;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;endSize=12;exitX=0.0000;exitY=0.4038;exitDx=0;exitDy=0;entryX=1.0000;entryY=0.4773;entryDx=0;entryDy=0;" target="cls2-c-civ">
-                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1160" y="312"/>
+                            <mxPoint x="1160" y="90"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="cls2-n31" edge="1" parent="cls2-layer" source="cls2-c-civ" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=9;labelBackgroundColor=#ffffff;endArrow=none;startArrow=none;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;" target="cls2-c-kal" value="melihat">
-                    <mxGeometry relative="1" as="geometry">
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="cls2-n32" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="0..*" vertex="1">
-                    <mxGeometry height="14" width="40" x="621" y="255" as="geometry"/>
+                    <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n33" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="0..*" vertex="1">
                     <mxGeometry height="14" width="40" x="621" y="197" as="geometry"/>
@@ -148,24 +144,25 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="cls2-n35" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="1" vertex="1">
-                    <mxGeometry height="14" width="40" x="325" y="365" as="geometry"/>
+                    <mxGeometry height="14" width="40" x="25" y="365" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n36" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="0..*" vertex="1">
                     <mxGeometry height="14" width="40" x="459.055" y="530" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n37" edge="1" parent="cls2-layer" source="cls2-c-krs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=9;labelBackgroundColor=#ffffff;endArrow=none;startArrow=none;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;" target="cls2-c-mhs" value="diajukan oleh">
-                    <mxGeometry relative="1" as="geometry">
-                    </mxGeometry>
+                    <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n38" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="0..*" vertex="1">
                     <mxGeometry height="14" width="40" x="201" y="705" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n39" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="1" vertex="1">
-                    <mxGeometry height="14" width="40" x="201" y="475" as="geometry"/>
+                    <mxGeometry height="14" width="40" x="-99" y="475" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n40" edge="1" parent="cls2-layer" source="cls2-c-dsn" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=9;labelBackgroundColor=#ffffff;endArrow=none;startArrow=none;exitX=0.3000;exitY=1.0000;exitDx=0;exitDy=0;entryX=1.0000;entryY=0.2830;entryDx=0;entryDy=0;" target="cls2-c-nm" value="menginput">
                     <mxGeometry relative="1" as="geometry">
                         <Array as="points">
+                            <mxPoint x="1325" y="390"/>
+                            <mxPoint x="960" y="390"/>
                             <mxPoint x="960" y="420"/>
                             <mxPoint x="800" y="420"/>
                             <mxPoint x="800" y="520"/>
@@ -173,14 +170,13 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="cls2-n41" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="1" vertex="1">
-                    <mxGeometry height="14" width="40" x="966" y="377" as="geometry"/>
+                    <mxGeometry height="14" width="40" x="1290" y="370" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n42" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="0..*" vertex="1">
                     <mxGeometry height="14" width="40" x="755" y="505" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n43" edge="1" parent="cls2-layer" source="cls2-c-adm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=9;labelBackgroundColor=#ffffff;endArrow=none;startArrow=none;exitX=0.0000;exitY=0.5147;exitDx=0;exitDy=0;entryX=1.0000;entryY=0.6604;entryDx=0;entryDy=0;" target="cls2-c-nm" value="mengesahkan dan mempublikasikan">
-                    <mxGeometry relative="1" as="geometry">
-                    </mxGeometry>
+                    <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n44" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="1" vertex="1">
                     <mxGeometry height="14" width="40" x="889.273" y="545" as="geometry"/>
@@ -189,40 +185,34 @@
                     <mxGeometry height="14" width="40" x="755" y="545" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n46" edge="1" parent="cls2-layer" source="cls2-c-adm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=9;labelBackgroundColor=#ffffff;endArrow=none;startArrow=none;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;" target="cls2-c-jdw" value="mengelola">
-                    <mxGeometry relative="1" as="geometry">
-                    </mxGeometry>
+                    <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n47" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="1..*" vertex="1">
-                    <mxGeometry height="14" width="40" x="1031" y="629" as="geometry"/>
+                    <mxGeometry height="14" width="40" x="1360" y="620" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n48" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="0..*" vertex="1">
                     <mxGeometry height="14" width="40" x="1031" y="705" as="geometry"/>
                 </mxCell>
-                <mxCell id="cls2-n49" edge="1" parent="cls2-layer" source="cls2-c-nm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=9;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;endSize=10;dashed=1;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;" target="cls2-c-e1">
-                    <mxGeometry relative="1" as="geometry">
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="cls2-n50" edge="1" parent="cls2-layer" source="cls2-c-krs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=9;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;endSize=10;dashed=1;exitX=1.0000;exitY=0.9420;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.2083;entryDx=0;entryDy=0;" target="cls2-c-e2">
-                    <mxGeometry relative="1" as="geometry">
-                    </mxGeometry>
-                </mxCell>
                 <mxCell id="cls2-n51" edge="1" parent="cls2-layer" source="cls2-c-adm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=9;labelBackgroundColor=#ffffff;endArrow=none;startArrow=none;exitX=0.9200;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.2400;entryY=0.0000;entryDx=0;entryDy=0;" target="cls2-c-mhs" value="mengelola data">
                     <mxGeometry relative="1" as="geometry">
                         <Array as="points">
+                            <mxPoint x="1510" y="440"/>
+                            <mxPoint x="1130" y="440"/>
                             <mxPoint x="1130" y="225"/>
                             <mxPoint x="130" y="225"/>
+                            <mxPoint x="130" y="240"/>
+                            <mxPoint x="-170" y="240"/>
                         </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="cls2-n52" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="1..*" vertex="1">
-                    <mxGeometry height="14" width="40" x="1136" y="475" as="geometry"/>
+                    <mxGeometry height="14" width="40" x="1470" y="461" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n53" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="0..*" vertex="1">
-                    <mxGeometry height="14" width="40" x="136" y="255" as="geometry"/>
+                    <mxGeometry height="14" width="40" x="-164" y="255" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n54" edge="1" parent="cls2-layer" source="cls2-c-krs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=9;labelBackgroundColor=#ffffff;endArrow=none;startArrow=none;exitX=1.0000;exitY=0.5072;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.4118;entryDx=0;entryDy=0;" target="cls2-c-jdw" value="memuat">
-                    <mxGeometry relative="1" as="geometry">
-                    </mxGeometry>
+                    <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n55" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="0..*" vertex="1">
                     <mxGeometry height="14" width="40" x="325" y="775" as="geometry"/>
@@ -231,14 +221,19 @@
                     <mxGeometry height="14" width="40" x="869.055" y="775" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n57" edge="1" parent="cls2-layer" source="cls2-c-dw" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=9;labelBackgroundColor=#ffffff;endArrow=none;startArrow=none;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;" target="cls2-c-krs" value="memutuskan">
-                    <mxGeometry relative="1" as="geometry">
-                    </mxGeometry>
+                    <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n58" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="0..1" vertex="1">
                     <mxGeometry height="14" width="40" x="201" y="935" as="geometry"/>
                 </mxCell>
                 <mxCell id="cls2-n59" parent="cls2-layer" style="text;html=1;align=left;verticalAlign=top;fontSize=9;" value="0..*" vertex="1">
                     <mxGeometry height="14" width="40" x="201" y="861" as="geometry"/>
+                </mxCell>
+                <mxCell id="SWeaOG5mX6ksZylQce8L-1" edge="1" parent="cls2-layer" source="cls2-c-dsn" style="rounded=0;html=1;fontSize=9;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="cls2-n14">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1660" y="492" as="sourcePoint"/>
+                        <mxPoint x="2570" y="270" as="targetPoint"/>
+                    </mxGeometry>
                 </mxCell>
             </root>
         </mxGraphModel>

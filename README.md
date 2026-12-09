@@ -32,6 +32,8 @@
 - 📫Pertemuan   - Assessment
 - 📫Pertemuan 7 - SEQUENCE DIAGRAM
 - 📫Pertemuan 8 - CLASS DIAGRAM DESAIN
+- 📫Pertemuan 9 - COMPONENT DIAGRAM: DARI CLASS DAN PACKAGE KE KOMPONEN PERANGKAT LUNAK
+
 
 - ⚡ Fun fact **I don't always know what I'm doing, but somehow it works. 🚀
     - ☕ Fuel : Coffee. More coffee. n some coffee
